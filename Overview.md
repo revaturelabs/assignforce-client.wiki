@@ -2,7 +2,7 @@
 
 # Overview
 
-The Overview component of the client application doesn't have a single supporting service. The overview component utilizes information from multiple services to compiles its view. The component supplies an overview of all batches maintained by Assignforce. The overview component has limited functionality for all roles involved.
+The Overview component of the client application doesn't have a single supporting service. The overview component utilizes information from multiple services to compile its view. The component supplies an overview of all batches maintained by Assignforce. The overview component has limited functionality for all roles involved.
 
 ## Component functionality
 The Overview component will display all batch information for all batches maintained in Assignforce. One should expect to see the batch name, curriculum, trainer and co-trainer, location, building, room, start date, end date and a progress bar for quick measurement of batch time progress. Some information is not required to create a batch refer to [Batches](../Batches)
