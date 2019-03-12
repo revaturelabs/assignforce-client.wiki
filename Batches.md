@@ -6,7 +6,7 @@ The Batches component is a combination of a couple of different components the B
 
 ## Component functionality
 ### Batches Form
-The batches form is used to create new batches see [Batches Service](../Service-API#batch-service). To create a batch the required fields are Curriculum and Start Date. All other fields are optional and can be edited from the batches list below the form. Once created successfully the batch will be added to the batches list which supports the other operations of batch management.
+The batches form is used to create new batches see [Batches Service](Service-API#batch-service). To create a batch the required fields are Curriculum and Start Date. All other fields are optional and can be edited from the batches list below the form. Once created successfully the batch will be added to the batches list which supports the other operations of batch management.
 
 ### Batches Timeline Filter
 Works closely with the Batches timeline to compile a view that displays the batches by trainer over time. The filter allows for timeline filtering based on Start/End date, Location, Curriculum, Building. Additional options including hiding and showing concluded batches, trainer-less batches, and batches with inactive trainers (see [Trainers](../Trainers)).
