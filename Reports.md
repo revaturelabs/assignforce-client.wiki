@@ -2,7 +2,7 @@
 
 # Reports
 
-The reports component of the client application relies on the [Batches Service](../Service-API#batch-service). The reports component compiles a view for 2 charts Outgoing Grads and Incoming Associates. The component supplies an overview for each category respectively for the current year.
+The reports component of the client application relies on the [Batches Service](Service-API#batch-service). The reports component compiles a view for 2 charts Outgoing Grads and Incoming Associates. The component supplies an overview for each category respectively for the current year.
 
 ## Component functionality
 The Reports component will display 2 separate charts that will display calculated values for incoming associates or outgoing graduates. This numbers are derived from the [Settings](../Settings) and the [Batches Service](../Service-API#batch-service)
