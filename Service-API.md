@@ -40,6 +40,7 @@ REST is a style of architecture that focuses on being client server independent.
 {
     skillId: number
 }
+```
 
 ## Curriculum Service
 ### API
@@ -72,6 +73,8 @@ REST is a style of architecture that focuses on being client server independent.
    context: string,
    skillId: number
 }
+```
+
 ## Location Service
 ### Location API
 | Method | Verb | Endpoint | Request Body | Response Body
