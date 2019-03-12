@@ -6,7 +6,7 @@ The curriculum component is a combination of multiple sections, Core curriculum,
 
 ## Component functionality
 ### Core and Focus Curriculum
-Both sections offer the same functionality of CRUD for a curriculum with only a semantic difference of Focus curricula being specialized. See [Curriculum Service](../Service-API#batch-service)
+Both sections offer the same functionality of CRUD for a curriculum with only a semantic difference of Focus curricula being specialized. See [Curriculum Service](Service-API#batch-service)
 
 ### Skills
 The skills section offers CRUD for skills objects
