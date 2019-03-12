@@ -136,6 +136,8 @@ REST is a style of architecture that focuses on being client server independent.
     startDate: date,
     room: number
 }
+```
+
 ## Skill Service
 ### API
 | Method | Verb | Endpoint | Request Body | Response Body
