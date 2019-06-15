@@ -9,6 +9,7 @@ REST is a style of architecture that focuses on being client server independent.
 [Skill Service](https://github.com/revaturelabs/assignforce-client/wiki/RESTful-API#skill-service)
 [Trainer Service](https://github.com/revaturelabs/assignforce-client/wiki/RESTful-API#trainer-service)
 [Settings Service](https://github.com/revaturelabs/assignforce-client/wiki/RESTful-API#settings-service)
+[Final Project Service](https://github.com/revaturelabs/assignforce-client/wiki/RESTful-API#final-project-service)
 ## Batch Service
 ### API
 | Method | Verb | Endpoint | Request Body | Response Body
@@ -32,7 +33,8 @@ REST is a style of architecture that focuses on being client server independent.
     location: number,
     building: number,
     room: number,
-    classSize: number
+    classSize: number,
+    finalProject: number
 }
 ```
 ### SkillIdHolder Object
@@ -226,3 +228,20 @@ REST is a style of architecture that focuses on being client server independent.
     defaultNamePattern: string
 }
 ```
+## Final Project Service
+### API
+| Method | Verb | Endpoint | Request Body | Response Body
+| --- | --- | --- | --- | --- |
+| Create Final Project| POST | "/final-project-service/" | Final Project Object | Final Project Object | 
+| Read All Projects| GET | "/final-project-service/" | none | Final Project Object array |
+| Read One Final Project (by id) | GET | "/final-project-service/{id}" | none | Final Project Object |
+| Update Final Project | PUT | "/final-project-service/" | Final Project Object | Final Project Object | 
+| Delete Final Project | DELETE | "/final-project-service/{id}" | none | 200 status |
+### Trainer Object
+```typescript
+{
+    id: number,
+    name: string,
+    description: string,
+    isActive: boolean,
+}
